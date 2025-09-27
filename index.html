@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form & Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e3f2fd; 
+      margin: 0;
+      padding: 20px;
+    }
+
+    .form-container {
+      width: 400px;
+      margin: 20px auto;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #1565c0;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    input, button, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #1565c0;
+    }
+
+    button {
+      background: #1565c0;
+      color: white;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0d47a1;
+    }
+
+    .table-container {
+      width: 500px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #1565c0;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="form-container">
+    <h2>Registration Form</h2>
+    <form id="registrationForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email">
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter your password">
+
+      <label for="number">Number:</label>
+      <input type="number" id="number" placeholder="Enter your number">
+
+      <label for="agree">Checkbox:</label>
+      <input type="checkbox" id="agree"> I agree
+
+      <label for="color">Color:</label>
+      <input type="color" id="color">
+
+      <label for="date">Date:</label>
+      <input type="date" id="date">
+
+      <label for="datetime">Date Time-local:</label>
+      <input type="datetime-local" id="datetime">
+
+      <label for="file">File:</label>
+      <input type="file" id="file">
+
+      <input type="hidden" id="hiddenValue">
+
+      <label for="month">Month:</label>
+      <input type="month" id="month">
+
+      <label>Radio:</label>
+      <input type="radio" id="male" name="gender"> Male
+      <input type="radio" id="female" name="gender"> Female
+
+      <label for="range">Range:</label>
+      <input type="range" id="range">
+
+      <label for="search">Search:</label>
+      <input type="search" id="search" placeholder="Search here">
+
+      <label for="tel">Tel:</label>
+      <input type="tel" id="tel" placeholder="Enter phone number">
+
+      <label for="time">Time:</label>
+      <input type="time" id="time">
+
+      <label for="url">URL:</label>
+      <input type="url" id="url" placeholder="Enter website link">
+
+      <label for="week">Week:</label>
+      <input type="week" id="week">
+
+      <button type="submit" id="submitBtn">Submit</button>
+      <button type="reset" id="resetBtn">Reset</button>
+    </form>
+  </div>
+
+  <div class="table-container">
+    <h2>Data Table</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Roll</th>
+        <th>CGPA</th>
+      </tr>
+      <tr>
+        <td>rakib</td>
+        <td>871203</td>
+        <td>1.00</td>
+      </tr>
+      <tr>
+        <td>ami-1</td>
+        <td>871203</td>
+        <td>1.50</td>
+      </tr>
+      <tr>
+        <td>ami-2</td>
+        <td>871203</td>
+        <td>2.00</td>
+      </tr>
+      <tr>
+        <td>ami-3</td>
+        <td>871203</td>
+        <td>3.00</td>
+      </tr>
+      <tr>
+        <td>ami-4</td>
+        <td>871203</td>
+        <td>4.00</td>
+      </tr>
+    </table>
+  </div>
+
+</body>
+</html>
