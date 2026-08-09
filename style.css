@@ -8726,12 +8726,12 @@ html {
 }
 
 
-.about-image-frame:hover .about-profile-image {
-    transform: scale(1.05);
-
-    filter: grayscale(0%);
+.activity-video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
 }
-
 
 /* =========================================================
    ABOUT RESPONSIVE
